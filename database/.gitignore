@@ -1,0 +1,6 @@
+*.dump
+*.sql.bak
+*.bak
+.env
+.DS_Store
+Thumbs.db
